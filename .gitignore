@@ -1,0 +1,23 @@
+# Build artifacts
+build/
+*.o
+*.so
+*.a
+*.dylib
+
+# Python
+__pycache__/
+*.egg-info/
+*.egg
+dist/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Benchmark output
+benchmark_results.json
